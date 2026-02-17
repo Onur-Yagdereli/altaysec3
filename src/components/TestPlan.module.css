@@ -1,0 +1,125 @@
+.section {
+  margin-bottom: 2rem;
+}
+
+.heading {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem;
+  color: var(--text);
+}
+
+.meta {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin: 0 0 1rem;
+}
+
+.intro {
+  font-size: 0.9rem;
+  color: var(--text);
+  margin: 0 0 1.5rem;
+  line-height: 1.5;
+}
+
+.modules {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.cardHead {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: none;
+  border: none;
+  color: var(--text);
+  font-size: 0.95rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.cardHead:hover {
+  background: var(--surface-hover);
+}
+
+.modId {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--accent);
+  min-width: 4rem;
+}
+
+.modName {
+  font-weight: 500;
+}
+
+.cardBody {
+  padding: 0 1rem 1rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.cardBody p {
+  margin: 0 0 0.5rem;
+}
+
+.sub {
+  margin-top: 0.75rem !important;
+}
+
+.testList {
+  margin: 0.25rem 0 0.5rem;
+  padding-left: 1.25rem;
+}
+
+.testList li {
+  margin-bottom: 0.35rem;
+}
+
+.testId {
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+  margin-right: 0.25rem;
+}
+
+.canary {
+  font-size: 0.85rem;
+  color: var(--warning);
+}
+
+.fail {
+  color: var(--danger);
+  font-weight: 500;
+}
+
+.mit {
+  color: var(--success);
+  font-size: 0.85rem;
+}
+
+.button {
+  padding: 0.75rem 1.25rem;
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.button:hover {
+  background: var(--accent-hover);
+}

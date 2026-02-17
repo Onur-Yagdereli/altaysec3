@@ -1,0 +1,219 @@
+.section {
+  margin-bottom: 2rem;
+}
+
+.heading {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 0 0 0.5rem;
+  color: var(--text);
+}
+
+.intro {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin: 0 0 1rem;
+  line-height: 1.5;
+}
+
+.addBtn {
+  padding: 0.6rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.addBtn:hover {
+  background: var(--surface-hover);
+}
+
+.form {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.formTitle {
+  font-size: 1rem;
+  margin: 0 0 1rem;
+  color: var(--text);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 0.75rem 1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.field label {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.field input,
+.field select,
+.field textarea {
+  padding: 0.5rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 0.875rem;
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 60px;
+}
+
+.groupLabel {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text);
+  margin: 1rem 0 0.5rem;
+}
+
+.riskBadge {
+  display: inline-block;
+  padding: 0.35rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.riskBadge[data-severity="Kritik"] { background: rgba(239,68,68,0.25); color: #f87171; }
+.riskBadge[data-severity="Yüksek"] { background: rgba(234,179,8,0.25); color: #facc15; }
+.riskBadge[data-severity="Orta"] { background: rgba(59,130,246,0.25); color: #93c5fd; }
+.riskBadge[data-severity="Düşük"] { background: rgba(34,197,94,0.25); color: #86efac; }
+
+.formActions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.cancelBtn {
+  padding: 0.5rem 1rem;
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text);
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+}
+
+.cancelBtn:hover {
+  background: var(--surface-hover);
+}
+
+.submitBtn {
+  padding: 0.5rem 1rem;
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: var(--radius);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.submitBtn:hover {
+  background: var(--accent-hover);
+}
+
+.list {
+  margin-bottom: 1.5rem;
+}
+
+.listTitle {
+  font-size: 0.95rem;
+  margin: 0 0 0.75rem;
+  color: var(--text);
+}
+
+.findingCard {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+  background: var(--surface);
+}
+
+.findingHead {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.findingId {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.severityBadge {
+  font-size: 0.75rem;
+  padding: 0.2rem 0.45rem;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.severityBadge[data-severity="Kritik"] { background: rgba(239,68,68,0.25); color: #f87171; }
+.severityBadge[data-severity="Yüksek"] { background: rgba(234,179,8,0.25); color: #facc15; }
+.severityBadge[data-severity="Orta"] { background: rgba(59,130,246,0.25); color: #93c5fd; }
+.severityBadge[data-severity="Düşük"] { background: rgba(34,197,94,0.25); color: #86efac; }
+
+.findingActions {
+  margin-left: auto;
+  display: flex;
+  gap: 0.35rem;
+}
+
+.smallBtn, .smallBtnDanger {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.8rem;
+  border-radius: 4px;
+  border: none;
+  background: var(--surface-hover);
+  color: var(--text);
+}
+
+.smallBtn:hover, .smallBtnDanger:hover {
+  background: var(--border);
+}
+
+.smallBtnDanger {
+  color: var(--danger);
+}
+
+.findingDesc {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin: 0.5rem 0 0;
+  line-height: 1.4;
+}
+
+.reportBtn {
+  padding: 0.75rem 1.25rem;
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: var(--radius);
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.reportBtn:hover {
+  background: var(--accent-hover);
+}
